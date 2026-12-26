@@ -175,7 +175,7 @@ nav a[aria-current]{text-decoration:underline;text-underline-offset:4px;color:va
 <!-- ===== EDIT 2: FRONT PAGE ===== -->
 <div class="dateline"><span>Sabtu · 21 Ogos 2027</span><span>Malaysia</span><span>Percuma</span></div>
 <div class="top">
-  <div class="mast"><small>Berita gembira</small><span>Utusan<br>Antarabangsa</span><a class="homelink" href="#home" aria-label="Go to the front page"></a></div>
+  <div class="mast"><small>Berita Gembira</small><span>Utusan<br>Antarabangsa</span><a class="homelink" href="#home" aria-label="Go to the front page"></a></div>
   <div class="topbox"><div id="count" hidden><p>Countdown until Wedding</p><div><b id="cd">0</b><span>Days</span></div><div><b id="ch">0</b><span>Hours</span></div><div><b id="cm">0</b><span>Mins</span></div></div><a class="tease" href="#flights"><b>Terbang!</b><br>Flights from the UK: what you will pay</a></div>
 </div>
 <nav><a href="#story">Global News</a><a href="#day">Schedule</a><a href="#venue">Venue</a><a href="#stay">Stay</a><a href="#dress">Outfits</a><a href="#flights">Flights</a><a href="#essentials">Essentials</a><a href="#soalan">FAQ</a><a href="#rsvp">RSVP</a></nav>
@@ -185,10 +185,14 @@ nav a[aria-current]{text-decoration:underline;text-underline-offset:4px;color:va
   
   <div class="lead">
     <p class="by">Ulasan Editor</p>
-    <p><b>Malaysia:</b> Family and friends are reported to be flying in from the cold rainy UK to celebrate Haris and Charis in <span data-k="place">Malaysia</span> this coming August.</p>
-    <p>The couple have planned some events including sightseeing, food trips and cultural events experience leading up to the wedding on the Saturday, 21st of August.</p>
+    <p>Dear family and friends,</p>
+    <p>Thank you so much for joining us for our Malaysian celebration. We know many of you are travelling a long way from the cold, rainy UK, and it means the world to us.</p>
+    <p>We have a few things planned: a night market, food trips and sightseeing in Kuala Lumpur, a day out in Putrajaya, and Charis’s Khatam Quran and henna evening. Then comes the big day on Saturday, 21 August, followed by a farewell lunch on Sunday.</p>
+    <p>Come for as much as you can. We can’t wait to share our home, our food and our happiness with you.</p>
+    <p>With love,<br>Haris and Charis</p>
     <p><a href="#rsvp">We kindly appreciate if you can RSVP by 16 May 2027 so we can assist in the arrangement. &raquo;</a></p>
   </div>
+  <div class="directory"><h2>Direktori</h2><div><a href="#story">Global News</a><a href="#day">Schedule</a><a href="#venue">Venue</a><a href="#stay">Stay</a><a href="#dress">Outfits</a><a href="#flights">Flights</a><a href="#essentials">Essentials</a><a href="#soalan">FAQ</a><a href="#rsvp">RSVP</a></div></div>
 </header>
 
 
@@ -366,6 +370,7 @@ document.getElementById('track').addEventListener('submit',function(e){
   var prev=bar.children[0],count=bar.children[1],next=bar.children[2],now=0;
   function show(i,scroll){
     now=Math.max(0,Math.min(pages.length-1,i));
+    paper.classList.toggle('onhome',now===0);
     pages.forEach(function(p,n){p.hidden=n!==now;});
     count.textContent=(now+1)+' / '+pages.length;
     prev.disabled=now===0;next.disabled=now===pages.length-1;
@@ -381,5 +386,6 @@ document.getElementById('track').addEventListener('submit',function(e){
   show(find(location.hash),false);
 })();
 </script>
+<style>.paper .lead{columns:1}.directory{margin:18px 0 8px;border-top:3px solid var(--ink);padding-top:8px}.directory h2{margin:0 0 10px;text-align:center}.directory>div{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.directory a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:56px;padding:6px 2px;background:var(--blue);color:#fff;text-decoration:none;font:700 1rem 'Head',sans-serif}.paper.onhome>nav{display:none}</style>
 </body>
 </html>
