@@ -207,8 +207,7 @@ nav a[aria-current]{text-decoration:underline;text-underline-offset:4px;color:va
 
 <!-- ===== EDIT 4: ITINERARY ===== -->
 <section id="day" class="tv">
-<h2>Perancangan Minggu</h2>
-<div class="note">Wedding Celebration Schedule</div>
+<span class="kick">Wedding Celebration Schedule</span><h2>Perancangan Minggu</h2><div class="rule"></div>
 <p class="swipe">Swipe sideways for each day &rarr;</p>
 <div class="guide">
 <div class="ch"><div class="logo"><b>18</b>Arrive</div><div class="day">Rabu</div><ul><li><span style="grid-column:1/-1">We highly suggest to everyone to arrive to Malaysia on this day.</span></li><li><span>18.00</span><span>Night market<small>Pasar Malam Taman Connaught</small></span></li><li><span>22.00</span><span>Mamak - South Indian Street Food</span></li><li><span>23.00</span><span>Rest</span></li></ul></div>
@@ -390,5 +389,6 @@ document.getElementById('track').addEventListener('submit',function(e){
 <style>.pair{display:flex;gap:6px;max-width:760px;margin:0 auto 12px}.pair img{display:block;min-width:0;width:0;height:auto;align-self:flex-start;border:1px solid var(--ink);margin:0;padding:0}</style>
 <style>.paper #day>h2{color:var(--ink)!important;background:none!important;text-align:left!important;padding-left:0!important}</style>
 <style>.paper .article p:not(.by){text-align:justify;hyphens:auto;-webkit-hyphens:auto;margin:0}.paper .article p:not(.by)+p{text-indent:1.4em}.paper .article p:not(.by):last-child{text-indent:0!important;margin-top:10px;text-align:left}</style>
+<style>.paper #day>h2{font-size:clamp(2rem,7vw,3.2rem)!important;border-bottom:1px solid var(--ink)!important}</style>
 </body>
 </html>
